@@ -1,5 +1,7 @@
 # AirMantaLab — Simulateur 3D & Étude Chaîne d'Énergie (Festo Air_ray)
 
+**Site en ligne (GitHub Pages) :** https://achrafelhimdi2007maroc-cloud.github.io/airmanta-lab/
+
 Application web interactive de conception, simulation physique 3D et étude comparative pour le projet biomimétique **Festo Air_ray (Air Manta — ENSAM)**, confrontant les **Prototypes 1 & 2** mesurés sous CATIA V5 R21 et analysant en profondeur les **4 blocs de la chaîne d'énergie** :
 
 1. **ALIMENTER** — Batteries LiPo 1S / 2S / 3S, Li-Ion ou passif sans batterie, avec contrôle de la **marge de décharge DoD 80 %** et résistance interne ($P_J = I^2 R_{\text{int}}$).
